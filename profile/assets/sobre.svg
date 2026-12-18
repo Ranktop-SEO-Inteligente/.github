@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 300" width="900" height="300" role="img">
+<title>Sobre a RankTop: consultoria estratégica para posicionar marcas no topo das buscas. Ser visto, ser lembrado e ser referência.</title>
+<defs>
+  <pattern id="ptss" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1.1" fill="#98B6DD" fill-opacity=".13"/>
+  </pattern>
+  <linearGradient id="bgs" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#04193A"/><stop offset="1" stop-color="#073169"/>
+  </linearGradient>
+  <radialGradient id="gls" cx=".9" cy=".1" r=".6">
+    <stop offset="0" stop-color="#98B6DD" stop-opacity=".22"/><stop offset="1" stop-color="#98B6DD" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="900" height="300" rx="16" fill="url(#bgs)"/>
+<rect width="900" height="300" rx="16" fill="url(#ptss)"/>
+<rect width="900" height="300" rx="16" fill="url(#gls)"/>
+<rect x=".75" y=".75" width="898.5" height="298.5" rx="16" fill="none" stroke="#98B6DD" stroke-opacity=".28" stroke-width="1.5"/>
+<text x="44" y="70" font-family="Arimo, 'Helvetica Neue', Arial, Helvetica, sans-serif" font-size="19" fill="#EDECED">A RankTop é a consultoria estratégica criada para</text><text x="44" y="100" font-family="Arimo, 'Helvetica Neue', Arial, Helvetica, sans-serif" font-size="19" fill="#EDECED">posicionar marcas no topo das buscas e consolidar</text><text x="44" y="130" font-family="Arimo, 'Helvetica Neue', Arial, Helvetica, sans-serif" font-size="19" fill="#EDECED">sua autoridade digital. Unimos ranking (presença,</text><text x="44" y="160" font-family="Arimo, 'Helvetica Neue', Arial, Helvetica, sans-serif" font-size="19" fill="#EDECED">visibilidade, competitividade) com top: o ponto mais</text><text x="44" y="190" font-family="Arimo, 'Helvetica Neue', Arial, Helvetica, sans-serif" font-size="19" fill="#EDECED">alto a ser conquistado.</text>
+<text x="44" y="250" font-family="Arimo, 'Helvetica Neue', Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#98B6DD">MOVIMENTO · ESTRATÉGIA · ASCENSÃO</text>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.3s" dur=".5s" fill="freeze"/><rect x="590" y="46" width="270" height="64" rx="12" fill="#98B6DD" fill-opacity=".12" stroke="#98B6DD" stroke-opacity=".4"/><polygon points="612,90 630,64 648,90" fill="#98B6DD"/><text x="664" y="75" font-family="Arimo, 'Helvetica Neue', Arial, Helvetica, sans-serif" font-size="19" font-weight="900" font-style="italic" fill="#fff">Ser visto</text><text x="664" y="96" font-family="Arimo, 'Helvetica Neue', Arial, Helvetica, sans-serif" font-size="14" fill="#98B6DD">no topo do Google</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.6499999999999999s" dur=".5s" fill="freeze"/><rect x="590" y="124" width="270" height="64" rx="12" fill="#98B6DD" fill-opacity=".12" stroke="#98B6DD" stroke-opacity=".4"/><polygon points="612,168 630,142 648,168" fill="#98B6DD"/><text x="664" y="153" font-family="Arimo, 'Helvetica Neue', Arial, Helvetica, sans-serif" font-size="19" font-weight="900" font-style="italic" fill="#fff">Ser lembrado</text><text x="664" y="174" font-family="Arimo, 'Helvetica Neue', Arial, Helvetica, sans-serif" font-size="14" fill="#98B6DD">pela sua audiência</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.0s" dur=".5s" fill="freeze"/><rect x="590" y="202" width="270" height="64" rx="12" fill="#98B6DD" fill-opacity=".12" stroke="#98B6DD" stroke-opacity=".4"/><polygon points="612,246 630,220 648,246" fill="#98B6DD"/><text x="664" y="231" font-family="Arimo, 'Helvetica Neue', Arial, Helvetica, sans-serif" font-size="19" font-weight="900" font-style="italic" fill="#fff">Ser referência</text><text x="664" y="252" font-family="Arimo, 'Helvetica Neue', Arial, Helvetica, sans-serif" font-size="14" fill="#98B6DD">no seu segmento</text></g>
+</svg>

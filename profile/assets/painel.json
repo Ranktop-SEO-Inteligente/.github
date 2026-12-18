@@ -21,5 +21,11 @@
       "data": "11/12/2026"
     }
   ],
-  "atualizado": "18/12/2026"
+  "atualizado": "18/12/2026",
+  "pagespeed": {
+    "performance": 73,
+    "accessibility": 95,
+    "best-practices": 92,
+    "seo": 92
+  }
 }
